@@ -1,0 +1,5 @@
+# 本地真实配置（含密码），不上传
+*.local.yml
+*.local.py
+.env
+secrets/
